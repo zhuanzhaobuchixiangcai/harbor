@@ -5,6 +5,7 @@ proxies:
     port: 443
     proto: tcp
     cipher: AES-128-CBC
+    data-ciphers: AES-128-CBC
     auth: SHA1
     username: vpn
     password: vpn

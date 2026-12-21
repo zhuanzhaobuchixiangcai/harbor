@@ -5,6 +5,7 @@ proxies:
     port: 995
     proto: tcp
     cipher: AES-128-CBC
+    data-ciphers: AES-128-CBC
     auth: SHA1
     username: vpn
     password: vpn
@@ -92,6 +93,7 @@ proxies:
     port: 995
     proto: tcp
     cipher: AES-128-CBC
+    data-ciphers: AES-128-CBC
     auth: SHA1
     username: vpn
     password: vpn
@@ -179,6 +181,7 @@ proxies:
     port: 1666
     proto: tcp
     cipher: AES-128-CBC
+    data-ciphers: AES-128-CBC
     auth: SHA1
     username: vpn
     password: vpn
@@ -266,6 +269,7 @@ proxies:
     port: 995
     proto: tcp
     cipher: AES-128-CBC
+    data-ciphers: AES-128-CBC
     auth: SHA1
     username: vpn
     password: vpn
