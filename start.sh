@@ -8,7 +8,7 @@ done
 PORT="${PORT:-8080}"
 sed "s/__UUID__/${APP_UUID}/g" /etc/app/core.yaml.tmpl > /tmp/core.yaml
 sed -e "s/__TOKEN__/${APP_TOKEN}/g" -e "s/__PORT__/${PORT}/g" /etc/app/edge.conf.tmpl > /tmp/edge.conf
-DOMAIN="${RENDER_EXTERNAL_HOSTNAME:-${APP_DOMAIN:-localhost}}"
+DOMAIN="${APP_DOMAIN:-${RAILWAY_PUBLIC_DOMAIN:-${RENDER_EXTERNAL_HOSTNAME:-localhost}}}"
 {
   for cc in jp kr us; do
     CC=$(printf %s "$cc" | tr a-z A-Z)
